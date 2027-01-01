@@ -1,0 +1,130 @@
+{
+ "ref": "951b1778c69f494478ab19cf865b4f143ef9160d",
+ "file": [
+  {
+   "path": "Gambar Kerja/Civil Works/1. SD _ BAB UMUM - JLTPL.pdf",
+   "sha": "d8a4483087c35dc639b3cbbbfbc26f58ba8508a6",
+   "size": 1333463
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/10. SD _ PAKU JALAN _ LTPL (UPDATE ADD 02).pdf",
+   "sha": "d2c43e7b99d7ef30a2aaa846fd0209d95ce238fb",
+   "size": 2994034
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/11. SD _ PATOK PENGARAH _ LTPL (UPDATE ADD 02).pdf",
+   "sha": "f0c9e3720c1aa60b5009445d37dd7a273a9e4db0",
+   "size": 3129681
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/12. SD _ REL PENGAMAN (GUARDRAIL) _ LTPL (UPDATE ADD 02).pdf",
+   "sha": "87b0973417eee3443a2edc9a16b59f215f54f315",
+   "size": 2968346
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/13. SD _ MARKA _ LTPL (UPDATE ADD 02).pdf",
+   "sha": "55dd9a83def664f16637b0eb3cc0add0967c8da0",
+   "size": 2768357
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/2. SD _ TIPIKAL PERKERASAN - JLTPL.pdf",
+   "sha": "5fcadbe4ad95d2036718e083f49cca537135b439",
+   "size": 737809
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/3. SD _ ALIGNMENT LAYOUT & CURVA - JLTPL.pdf",
+   "sha": "82315a727ca685f4d691c8b70a7fa669cbb17415",
+   "size": 767226
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/4. SD _ PLAN & PROFIL - JLTPL (UPDATE ADD 02).pdf",
+   "sha": "6b5c0eebd78a435c727bd0622ea56128dbd48604",
+   "size": 9116249
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/5. SD _ CROSS SECTION - JLTPL (UPDATE ADD 02).pdf",
+   "sha": "5c80dc87317c2555ea04f492709c041d0c56e526",
+   "size": 23404441
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/6. SD _ LAYOUT MASTER _ TITIK UJI - SPT BORLOG.pdf",
+   "sha": "10a962edf04e3ec31319e3efef2bf52cecc7500a",
+   "size": 843538
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/7. SD _ AREA GEOTEKSTILE - STA. 5+825 ~ 5+925.pdf",
+   "sha": "dc10921b81af27fa229d01e4afff1ee63a24c689",
+   "size": 847664
+  },
+  {
+   "path": "Gambar Kerja/Civil Works/9. SD _ DRAINASE _ JLTPL (UPDATE ADD 02) - 190.62 m3 OK.pdf",
+   "sha": "ee24edb8e06c30e2b5bd0f5ea0c30d7e7c022d0d",
+   "size": 3299860
+  },
+  {
+   "path": "Gambar Kerja/Structural Works/8. SD _ BOX CULVERT (UPDATE ADD 02).pdf",
+   "sha": "3721d3dba4b2c8a3e940928c80a2b88061545dcd",
+   "size": 27939967
+  },
+  {
+   "path": "Geospatial Map/Avenza_20261031_JLTPL.pdf",
+   "sha": "eb39058cad0bf22be595390c221e029c92beb285",
+   "size": 7149759
+  },
+  {
+   "path": "Laporan/Laporan Mingguan/225305_ACP Lintas Tengah Pulau Laut 20261110_M47.pdf",
+   "sha": "9d69cc520072f7dbeaaf0d84545e4ba45e763d4a",
+   "size": 14985462
+  },
+  {
+   "path": "Laporan/Laporan Photogrammetry/Laporan Progress Volume  W47 (20261110).pdf",
+   "sha": "7aa067c3aee2f7c2d57bb868e3ab4dcbeee77676",
+   "size": 2467299
+  },
+  {
+   "path": "Structural/10+278-IFC.ifc.gz",
+   "sha": "eac92032b16059860214d047fb3b9cce92b1d4b5",
+   "size": 912502
+  },
+  {
+   "path": "Structural/8+268-IFC.ifc.gz",
+   "sha": "c7cbdf601aa670a93e401a83477fba0d8bc35ed2",
+   "size": 919798
+  },
+  {
+   "path": "Structural/8+767-IFC.ifc.gz",
+   "sha": "4b553e723cccbb3a8adb1b32cdc3bab35087f6bf",
+   "size": 1667403
+  },
+  {
+   "path": "Structural/9+081-IFC.ifc.gz",
+   "sha": "e3c72e73d8fb84b51af58cc9ca58f10d0351c798",
+   "size": 808253
+  },
+  {
+   "path": "Structural/9+746-IFC.ifc.gz",
+   "sha": "9c780f4204a2e981fbc81bd86e5679f28a774f9a",
+   "size": 708560
+  },
+  {
+   "path": "Structural/9+880-IFC.ifc.gz",
+   "sha": "e9c64c881fa16e2cb372c2f8e4b57795763cae64",
+   "size": 807972
+  },
+  {
+   "path": "Structural/katalog.json",
+   "sha": "1699c2d2ececb72447f0c6c7f03fb2eccd9fc443",
+   "size": 1882
+  },
+  {
+   "path": "Survey Data/SurveyData_20261116_JLTPL.csv",
+   "sha": "ae126389102982a75c3e12870f9c2889208e8202",
+   "size": 281454
+  },
+  {
+   "path": "index.json",
+   "sha": "79e49fbd3c7994a14fba5e38a718bd162de1a99a",
+   "size": 51
+  }
+ ]
+}
