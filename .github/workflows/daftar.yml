@@ -1,0 +1,47 @@
+name: Perbarui daftar file
+on:
+  push:
+    branches: [main]
+    paths-ignore: [daftar.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daftar
+  cancel-in-progress: false
+jobs:
+  daftar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Buat daftar.json
+        run: |
+          for coba in 1 2 3; do
+            git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, subprocess
+          g = lambda *a: subprocess.check_output(["git", *a])
+          files = []
+          for b in g("ls-tree", "-r", "-l", "-z", "HEAD").split(b"\0"):
+              if not b: continue
+              meta, path = b.split(b"\t", 1)
+              path = path.decode("utf-8")
+              _, _, sha, size = meta.decode().split()
+              if path == "daftar.json" or path.startswith(".") or path.endswith(".gitkeep"): continue
+              files.append({"path": path, "sha": sha, "size": int(size)})
+          lama = {}
+          try: lama = json.load(open("daftar.json", encoding="utf-8"))
+          except Exception: pass
+          if lama.get("file") != files:
+              json.dump({"ref": g("rev-parse", "HEAD").decode().strip(), "file": files},
+                        open("daftar.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+            git add daftar.json
+            git diff --cached --quiet && exit 0
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Perbarui daftar file"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
